@@ -1,0 +1,14 @@
+[build-system]
+requires = ["scikit-build-core>=0.9", "nanobind>=2.0"]
+build-backend = "scikit_build_core.build"
+
+[project]
+name = "lean-pool"
+version = "0.1.0"
+description = "High-throughput parallel Lean 4 worker pool and proof-search DAG"
+requires-python = ">=3.10"
+
+[tool.scikit-build]
+cmake.version = ">=3.22"
+cmake.args = ["-DLEAN_POOL_BUILD_PYTHON=ON", "-DLEAN_POOL_BUILD_TESTS=OFF"]
+wheel.packages = ["python/lean_pool"]
