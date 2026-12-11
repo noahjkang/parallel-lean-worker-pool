@@ -1,1 +1,7 @@
 gitignore
+build/
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.egg-info/
